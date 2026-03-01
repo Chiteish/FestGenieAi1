@@ -33,3 +33,8 @@ dist-ssr
 
 # Temporary files
 git-tracked-files.txt
+
+backend/.env
+.env
+__pycache__/
+*.pyc
